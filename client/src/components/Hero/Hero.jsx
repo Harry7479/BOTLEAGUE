@@ -363,12 +363,12 @@ const Hero = () => {
               <div className="bg-black/40 border border-darkBorder p-3 rounded space-y-1 text-xs text-gray-400">
                 <div className="flex justify-between">
                   <span>Registration Fee:</span>
-                  <span className="font-bold text-white">999 INR</span>
+                  <span className="font-bold text-green-400">FREE</span>
                 </div>
                 <div className="flex justify-between">
-                  <span>Payment Gateway:</span>
+                  <span>Status:</span>
                   <span className="text-yellow-500 font-semibold uppercase tracking-widest text-[10px]">
-                    Mock Secure Checkout
+                    Instant Enrollment
                   </span>
                 </div>
               </div>
@@ -381,10 +381,10 @@ const Hero = () => {
                 {regLoading ? (
                   <>
                     <Loader2 className="h-4 w-4 animate-spin" />
-                    <span>Processing Payment...</span>
+                    <span>Registering...</span>
                   </>
                 ) : (
-                  <span>Pay & Register Team</span>
+                  <span>Register Team</span>
                 )}
               </button>
             </form>

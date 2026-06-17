@@ -1,6 +1,5 @@
 const Competition = require('../models/Competition');
 const { sendCompetitionRegistrationEmail } = require('../services/emailService');
-const { processPayment } = require('../services/paymentService');
 
 
 const getCompetitions = async (req, res, next) => {
@@ -96,15 +95,6 @@ const registerForCompetition = async (req, res, next) => {
     if (parsedMembers.length + 1 > competition.maxTeamSize) {
       res.status(400);
       throw new Error(`Team size exceeds maximum allowed size of ${competition.maxTeamSize}`);
-    }
-
-    
-    const fee = 999;
-    try {
-      await processPayment(fee, 'card_mock_123');
-    } catch (payErr) {
-      res.status(400);
-      throw new Error(`Payment failed: ${payErr.message}`);
     }
 
     

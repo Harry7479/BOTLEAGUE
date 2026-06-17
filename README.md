@@ -1,6 +1,6 @@
 # Botleague - India's Ultimate Robotics Arena
 
-Botleague is a modern, responsive full-stack web application designed for a premium robotics combat league ecosystem. Built with a futuristic dark-tech design, it integrates user authentication, team registrations, tournament charts, ecosystem signup portals, mock payments, and a complete administrator management terminal.
+Botleague is a modern, responsive full-stack web application designed for a premium robotics combat league ecosystem. Built with a futuristic dark-tech design, it integrates user authentication, team registrations, tournament charts, ecosystem signup portals, and a complete administrator management terminal.
 
 ---
 
@@ -33,7 +33,7 @@ Task01/
 │   │   ├── middleware/         # Auth, admin, upload, and error middlewares
 │   │   ├── models/             # Mongoose Schemas (User, Competition, Sponsor, Contact)
 │   │   ├── routes/             # Express routes
-│   │   ├── services/           # Mock Email and Payment services
+│   │   ├── services/           # Nodemailer Email service
 │   │   ├── utils/              # JWT, token generators, and database seeder
 │   │   ├── app.js              # Express app setup
 │   │   └── server.js           # Server port listener entry point
@@ -99,7 +99,7 @@ Open your browser and navigate to **`http://localhost:5173`**:
    - Enter your details. **Note**: If your email contains the word `"admin"` (e.g. `admin@botleague.in`), you will be automatically granted the **Admin** role for testing purposes!
 3. **Registering a Team**:
    - Under **Competitions & Leagues**, click **Register** on any event.
-   - Enter a team name and crew list, then submit. The system processes a mock payment of 999 INR and registers your team in the database.
+   - Enter a team name and crew list, then submit. The system instantly registers your team in the database.
 4. **Updating Profiles**:
    - Go to your **Dashboard** -> **Profile Settings** to update your name or change your security passkey.
 5. **Ecosystem & Contact Forms**:
